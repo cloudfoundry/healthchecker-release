@@ -30,7 +30,7 @@ if (( failure_counter < 10 )); then
   until /var/vcap/bosh/bin/monit summary | grep "${JOB}" | grep -v healthchecker | grep running; do
     sleep 1
   done
-  /var/vcap/bosh/bin/monit reload "%{JOB}-healthchecker"
+  /var/vcap/bosh/bin/monit reload
   echo "$(date) - pid: $BASHPID - ${JOB} was restarted" >> "$LOGFILE"
 else
   echo "$(date) - pid: $BASHPID - 10 consecutive failures in a row. Stopping healthcheck to avoid constantly bringing down the main service." >> "${LOGFILE}"
