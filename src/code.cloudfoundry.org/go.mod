@@ -3,9 +3,9 @@ module code.cloudfoundry.org
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.99.0
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.46.0
+	code.cloudfoundry.org/lager/v3 v3.100.0
+	github.com/onsi/ginkgo/v2 v2.40.2
+	github.com/onsi/gomega v1.47.4
 	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v2 v2.4.0
 )
